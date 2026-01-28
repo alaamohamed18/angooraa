@@ -1,0 +1,25 @@
+
+var allsections=document.querySelectorAll("section")
+
+var alllinks=document.querySelectorAll("section")
+
+
+
+
+
+
+
+
+
+window.addEventListener("scroll",function(){
+    var targetsection;
+
+    for (let i = 0; i<allsections.length; i++) {
+
+        if (this.scrollY>=allsections[i].offsetTop) {
+           targetsection= allsections[i].getAttribute("id")
+        }
+        
+        
+    }
+})

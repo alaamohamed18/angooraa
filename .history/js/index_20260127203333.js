@@ -1,0 +1,34 @@
+
+var allsections=document.querySelectorAll("section")
+
+var alllinks=document.querySelectorAll("nav a")
+
+
+
+
+
+
+
+
+
+window.addEventListener("scroll",function(){
+    var targetsection;
+
+    for (let i = 0; i<allsections.length; i++) {
+
+        if (this.scrollY>=allsections[i].offsetTop) {
+           targetsection= allsections[i].getAttribute("id")
+        }
+        
+        
+    }
+
+
+
+    for (let i = 0; i < alllinks.length; i++) {
+       if (alllinks[i].getAttribute("href")==`#${targetsection}`) {
+        
+       }
+        
+    }
+})

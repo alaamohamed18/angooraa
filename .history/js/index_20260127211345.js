@@ -1,0 +1,45 @@
+
+var allsections=document.querySelectorAll("section")
+
+var alllinks=document.querySelectorAll("nav a")
+
+window.addEventListener("scroll",function(){
+scrollspy()
+})
+
+function scrollspy(){
+        var targetsection;
+
+    for (let i = 0; i<allsections.length; i++) {
+
+        if (this.scrollY>=allsections[i].offsetTop) {
+           targetsection= allsections[i].getAttribute("id")
+        }
+        
+        
+    }
+
+    for (let i = 0; i < alllinks.length; i++) {
+       if (alllinks[i].getAttribute("href")==`#${targetsection}`) {
+        alllinks[i].classList.add("active")
+       }
+       else{
+         alllinks[i].classList.remove("active")
+       }
+        
+    }
+}
+
+
+
+
+
+document.getElementById("theme-toggle-button").addEventListener("click",function(){
+    document.querySelector("html").classList.toggle("dark")
+    if (localStorage.getItem("mode")==dark) {
+        localStorage.setItem("mode","light")
+    }
+    else{
+        localStorage.setItem("mode","da")
+    }
+})
